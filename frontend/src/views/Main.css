@@ -1,0 +1,11 @@
+.Main {
+    height: 862px;
+}
+
+@media (max-width: 768px) {
+    .Main .mainGrid {
+        min-height: calc(100vh - 160px - 50px);
+        padding: 10px;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
